@@ -2,9 +2,6 @@
 
 A full-stack portfolio management application that uses Monte Carlo simulation to forecast investment outcomes, analyze risk, and visualize potential future portfolio values.
 
-![QuantumWealth](https://img.shields.io/badge/Status-Production%20Ready-success)
-![License](https://img.shields.io/badge/License-MIT-blue)
-
 ## 🎯 Project Overview
 
 QuantumWealth helps investors understand their portfolio risk by running thousands of simulations based on historical return patterns and volatility. The application provides:
@@ -157,14 +154,6 @@ Calculate efficient frontier.
    - Median: Most likely outcome (50% probability)
    - 10th percentile: Worst case scenario (90% confidence above this)
 
-## 🎨 Design Philosophy
-
-The UI features a sophisticated dark theme with amber/orange accents:
-- Deep slate backgrounds with gradient overlays
-- Amber highlights for important data
-- Smooth animations for state transitions
-- Color-coded risk levels (green=upside, red=downside)
-
 ## 📊 Mathematical Foundation
 
 ### Expected Portfolio Return
@@ -200,26 +189,3 @@ cd backend
 npm test
 ```
 
-## ⚠️ Disclaimer
-
-This tool is for educational purposes only. Past performance does not guarantee future results. The Monte Carlo simulation makes simplifying assumptions and should not be the sole basis for investment decisions. Always consult with a qualified financial advisor.
-
-## 📝 License
-
-MIT License - feel free to use this project for learning or as a foundation for your own portfolio management tool.
-
-## 🤝 Contributing
-
-Contributions welcome! Areas of interest:
-- Improving simulation accuracy
-- Adding more asset classes
-- Enhancing visualizations
-- Performance optimizations
-
-## 📧 Support
-
-For questions or issues, please open an issue on GitHub.
-
----
-
-**Built with ❤️ for investors who want to understand their portfolio risk**
